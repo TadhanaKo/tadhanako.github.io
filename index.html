@@ -36,6 +36,12 @@ footer strong{display:block;color:#ede0e5;font-size:1rem;letter-spacing:.04em}
 @media(max-width:740px){main{padding:32px 16px 25px}.hero{padding-bottom:25px}.grid{grid-template-columns:1fr;gap:14px}.edition{display:grid;grid-template-columns:105px minmax(0,1fr);grid-template-rows:auto auto auto auto;gap:0 16px;padding:14px;align-items:start}.cover{grid-column:1;grid-row:1/5;margin:0;width:105px;align-self:start}.lang,.title,.meta,.download{grid-column:2}.title{min-height:0;margin:0 0 8px}.lang{margin-bottom:3px}.meta{margin:0 0 10px}.download{font-size:.93rem;min-height:44px;padding:9px}.hero{padding-left:0;padding-right:0}footer{margin-top:24px}}
 @media(max-width:350px){.edition{grid-template-columns:82px 1fr;gap:0 12px}.cover{width:82px}}
 @media(prefers-reduced-motion:reduce){.download{transition:none}}
+/* Download statistics: visually matched to the existing edition cards. */
+.download-count{text-align:center;color:var(--muted);font-size:.84rem;margin:10px 0 0;line-height:1.35;font-variant-numeric:tabular-nums}
+.download-count strong,.total-downloads strong{color:#f4edf0;font-weight:650}
+.total-downloads{text-align:center;margin:24px auto 0;color:var(--muted);font-size:.88rem;line-height:1.6;font-variant-numeric:tabular-nums}
+.total-downloads strong{display:inline-block;font-size:1.5rem;color:#ee8198;margin-top:3px}
+@media(max-width:740px){.edition{grid-template-rows:auto auto auto auto auto}.cover{grid-row:1/6}.download-count{grid-column:2;margin:8px 0 0}.total-downloads{margin-top:20px}}
 </style>
 </head>
 <body>
@@ -52,24 +58,63 @@ footer strong{display:block;color:#ede0e5;font-size:1rem;letter-spacing:.04em}
 <h2 class="lang">🇩🇪 Deutsch</h2>
 <p class="title">Der Mensch hinter TadhanaKo</p>
 <p class="meta">30 Seiten · PDF · Kostenlos</p>
-<a class="download" href="downloads/Der%20Mensch%20hinter%20TadhanaKo.pdf" download="Der Mensch hinter TadhanaKo.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF herunterladen</a>
+<a class="download" href="https://github.com/TadhanaKo/tadhanako.github.io/releases/download/v1.0.0/Der_Mensch_hinter_TadhanaKo.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF herunterladen</a>
+<p class="download-count">Downloads: <strong data-asset="Der_Mensch_hinter_TadhanaKo.pdf">–</strong></p>
 </article>
 <article class="edition" lang="en">
 <img class="cover" src="assets/cover-en.webp" width="671" height="952" alt="English edition book cover">
 <h2 class="lang">🇬🇧 English</h2>
 <p class="title">The Person Behind TadhanaKo</p>
 <p class="meta">30 pages · PDF · Free</p>
-<a class="download" href="downloads/The%20Person%20Behind%20TadhanaKo.pdf" download="The Person Behind TadhanaKo.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download PDF</a>
+<a class="download" href="https://github.com/TadhanaKo/tadhanako.github.io/releases/download/v1.0.0/The_Person_Behind_TadhanaKo.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download PDF</a>
+<p class="download-count">Downloads: <strong data-asset="The_Person_Behind_TadhanaKo.pdf">–</strong></p>
 </article>
 <article class="edition" lang="tl">
 <img class="cover" src="assets/cover-tl.webp" width="671" height="952" alt="Pabalat ng aklat sa Tagalog">
 <h2 class="lang">🇵🇭 Tagalog</h2>
 <p class="title">Ang Tao sa Likod ng TadhanaKo</p>
 <p class="meta">30 pahina · PDF · Libre</p>
-<a class="download" href="downloads/Ang%20Tao%20sa%20Likod%20ng%20TadhanaKo.pdf" download="Ang Tao sa Likod ng TadhanaKo.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>I-download ang PDF</a>
+<a class="download" href="https://github.com/TadhanaKo/tadhanako.github.io/releases/download/v1.0.0/Ang_Tao_sa_Likod_ng_TadhanaKo.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>I-download ang PDF</a>
+<p class="download-count">Downloads: <strong data-asset="Ang_Tao_sa_Likod_ng_TadhanaKo.pdf">–</strong></p>
 </article>
 </section>
+<p class="total-downloads" aria-live="polite">Gesamtdownloads · Total downloads · Kabuuang download<br><strong id="total-downloads">–</strong></p>
 <footer><span>Kahit mahaba ang daan.</span><strong>Every Step Counts.</strong></footer>
 </main>
+<script>
+(() => {
+  const endpoint = 'https://api.github.com/repos/TadhanaKo/tadhanako.github.io/releases/tags/v1.0.0';
+  const counters = Array.from(document.querySelectorAll('[data-asset]'));
+  const total = document.getElementById('total-downloads');
+  const validCount = value => Number.isSafeInteger(value) && value >= 0;
+  async function loadDownloads() {
+    try {
+      const response = await fetch(endpoint, {headers: {'Accept': 'application/vnd.github+json'}});
+      if (!response.ok) throw new Error('Statistics unavailable');
+      const release = await response.json();
+      if (!Array.isArray(release.assets)) throw new Error('Statistics unavailable');
+      const counts = new Map(release.assets.map(asset => [asset.name, asset.download_count]));
+      let sum = 0;
+      let complete = true;
+      for (const counter of counters) {
+        const count = counts.get(counter.dataset.asset);
+        if (validCount(count)) {
+          counter.textContent = String(count);
+          sum += count;
+        } else {
+          counter.textContent = '–';
+          complete = false;
+        }
+      }
+      total.textContent = complete && validCount(sum) ? String(sum) : '–';
+    } catch (error) {
+      // An unavailable API must never be shown as zero downloads.
+      counters.forEach(counter => { counter.textContent = '–'; });
+      total.textContent = '–';
+    }
+  }
+  loadDownloads();
+})();
+</script>
 </body>
 </html>
